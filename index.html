@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2e7d32">
+  <title>Quitanda</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone-192.png">
+  <link rel="apple-touch-icon" href="icone-192.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header><h1 id="titulo">Quitanda</h1></header>
+  <main id="tela"></main>
+  <nav id="menu">
+    <button data-aba="inicio"><b>🏠</b>Início</button>
+    <button data-aba="pedidos"><b>🧾</b>Pedidos</button>
+    <button data-aba="estoque"><b>🍎</b>Estoque</button>
+    <button data-aba="compras"><b>🛒</b>Compras</button>
+    <button data-aba="ajustes"><b>⚙️</b>Ajustes</button>
+  </nav>
+  <div id="janela" hidden></div>
+  <div id="aviso" role="status" hidden></div>
+  <script src="qr.js"></script>
+  <script src="pix.js"></script>
+  <script src="nota.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
